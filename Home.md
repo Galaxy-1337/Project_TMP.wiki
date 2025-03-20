@@ -3,14 +3,19 @@ Welcome to the Game "The minesweeper" wiki! This program is designed for the ent
 
 Authors: 
 
+https://github.com/maasyaa
 
 Work plan: 
 
-Week 1 Repository structure
+WEEK 1 
+
+Repository structure
 
 Program structure
 
-Week 2 Refinement of the program structure (Server architecture, interaction interface)
+WEEK 2 
+
+Refinement of the program structure (Server architecture, interaction interface)
 
 Server version 1.
  
