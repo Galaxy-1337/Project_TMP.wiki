@@ -7,13 +7,13 @@
 ## Новиков - https://github.com/7temka7
 Work plan: 
 
-WEEK 1 
+### WEEK 1 
 
 Repository structure
 
 Program structure
 
-WEEK 2 
+### WEEK 2 
 
 Refinement of the program structure (Server architecture, interaction interface)
 
