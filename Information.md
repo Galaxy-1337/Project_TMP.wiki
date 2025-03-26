@@ -7,8 +7,7 @@
 ###  [Новиков](https://github.com/7temka7) 
 
 ## Documentation
-[UseCase](https://app.diagrams.net/?src=about#HGalaxy-1337%2FProject_TMP%2FUseCase%2FUseCase.drawio#%7B%22pageId%22%3A%22CN-3RC3Qf1hBCv_VsQa6%22%7D)
-
+[UseCase](https://app.diagrams.net/?src=about#HGalaxy-1337%2FProject_TMP%2FDocuments%2FUseCase.drawio#%7B%22pageId%22%3A%226_4O1U7KjFGOqxFEIL-z%22%7D)
 Диаграмма классов
 
 ## Work plan: 
