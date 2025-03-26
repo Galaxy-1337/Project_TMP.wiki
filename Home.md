@@ -6,6 +6,8 @@
 ## [Минина](https://github.com/0Darya)
 ## [Новиков](https://github.com/7temka7) 
 
+### 
+
 ### Work plan: 
 
 ### WEEK 1 
