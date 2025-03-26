@@ -6,9 +6,10 @@
 ## [Минина](https://github.com/0Darya)
 ## [Новиков](https://github.com/7temka7) 
 
-### 
+### Documentation
+[UseCase](https://app.diagrams.net/?src=about#HGalaxy-1337%2FProject_TMP%2FUseCase%2FUseCase.drawio#%7B%22pageId%22%3A%22CN-3RC3Qf1hBCv_VsQa6%22%7D)
 
-### Work plan: 
+## Work plan: 
 
 ### WEEK 1 
 
