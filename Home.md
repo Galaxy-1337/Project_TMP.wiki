@@ -3,7 +3,7 @@
 ## Authors: 
 ## Попиков - https://github.com/Galaxy-1337
 ## Казарян - https://github.com/maasyaa
-## Минина - 
+## Минина - https://github.com/0Darya
 ## Новиков - https://github.com/7temka7
 Work plan: 
 
