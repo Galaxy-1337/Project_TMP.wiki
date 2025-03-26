@@ -5,7 +5,8 @@
 ## Казарян - https://github.com/maasyaa
 ## Минина - https://github.com/0Darya
 ## Новиков - https://github.com/7temka7
-Work plan: 
+
+### Work plan: 
 
 ### WEEK 1 
 
