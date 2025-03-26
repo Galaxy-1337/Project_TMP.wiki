@@ -8,6 +8,7 @@
 
 ## Documentation
 [UseCase](https://app.diagrams.net/?src=about#HGalaxy-1337%2FProject_TMP%2FDocuments%2FUseCase.drawio#%7B%22pageId%22%3A%226_4O1U7KjFGOqxFEIL-z%22%7D)
+
 Диаграмма классов
 
 ## Work plan: 
